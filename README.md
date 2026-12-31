@@ -34,4 +34,3 @@ Claude Code: `claude mcp add motion-studio -- node C:/Users/Foinite/Desktop/pcMC
 ## Licences
 Kokoro voices (model and package): Apache 2.0. Fonts Bangers and Comic Neue: SIL Open Font License.
 Voice "john": public domain. Piper (voice engine): MIT, github.com/rhasspy/piper. Do not use the Piper voices ryan or hfc_male (non-commercial) or alan (all rights reserved) on YouTube.
-"# motion-stud" 

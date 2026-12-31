@@ -1,7 +1,7 @@
 # Motion Studio for Windows
 Your episodes and channel folders are NOT part of the code. After installing, run the app once, then Folders > Open studio folder and copy `episodes` and `channel` from my-content.zip into it.
 
-Build without GitHub: install Node 22, then run `npm install`, `npm install --prefix vendor/kokoro`, `npm run dist`. The installer is in `dist/`.
+Build without GitHub: install Node 22, then run `npm install`, `cd vendor/kokoro`, `npm install`, `cd ../..`, `npm run dist`. The installer is in `dist/`.
 
 Build with GitHub: put these files in a GitHub repository (include the hidden .github folder), open Actions, run "Build Windows app", download the MotionStudio-windows artifact.
 
