@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Motion Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 3h26v26H3z' fill='%23fff' stroke='%2314171c' stroke-width='3'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%23d3202f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/next/style.css">
+
+<header id="top">
+  <b class="logo">Motion Studio</b>
+  <button id="shelfBtn" aria-expanded="false" aria-controls="shelf"><span id="epTitle">Loading…</span><i>All episodes</i></button>
+  <span id="msg" role="status"></span>
+  <button id="undo" title="Ctrl+Z" disabled>Undo</button>
+  <button id="save" title="Ctrl+S" disabled>Save</button>
+</header>
+
+<main id="desk">
+  <section id="board" aria-label="Preview">
+    <div id="stage"><div id="page"><canvas id="c"></canvas><p id="blank" hidden></p></div></div>
+    <div id="transport"><button id="play" aria-label="Play"><svg viewBox="0 0 20 20" aria-hidden="true"><path/></svg></button><span id="time"></span></div>
+    <p id="hint"></p>
+  </section>
+  <section id="side" aria-label="Details"></section>
+  <section id="finish" aria-label="Finish the video"></section>
+  <section id="timeline" aria-label="Timeline">
+    <div id="tlbar"><h2>Timeline</h2><span id="tlnote">Drag a sound or flash to move it. Click anything to change it.</span><span class="zoom"><button id="zout" aria-label="Zoom out">−</button><button id="zfit">Fit</button><button id="zin" aria-label="Zoom in">+</button></span></div>
+    <div id="tl"></div>
+  </section>
+  <section id="shelf" aria-label="Episodes" hidden></section>
+</main>
+<dialog id="ask"></dialog>
+<audio id="au" preload="auto"></audio>
+<script type="module" src="/next/app.js"></script>
+</html>

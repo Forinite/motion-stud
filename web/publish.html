@@ -1,0 +1,47 @@
+<!doctype html><meta charset="utf-8"><title>Import and schedule</title>
+<style>body{font:15px system-ui;background:#15121a;color:#eee;max-width:760px;margin:auto;padding:20px}a{color:#fc6}section{background:#211d28;border-radius:10px;padding:16px;margin:16px 0}input,select,textarea,button{font:inherit;background:#15121a;color:#eee;border:1px solid #555;border-radius:6px;padding:8px;box-sizing:border-box}label{display:block;margin:10px 0}label>input:not([type=checkbox]),label>select,textarea{display:block;width:100%}button{background:#d7201c;border:0;cursor:pointer}#drop{border:2px dashed #777;border-radius:10px;padding:30px;text-align:center}#msg{position:sticky;top:0;background:#fc6;color:#000;padding:8px}#msg:empty{display:none}li{margin:6px 0;cursor:pointer}</style>
+<a href="/">← Studio</a><div id="msg"></div>
+<section><h2>Add episodes</h2><div id="drop">Drop episode .zip files here, or <input type="file" id="pick" accept=".zip" multiple></div></section>
+<section><h2>Schedule a post</h2>
+<label>Episode<select id="ep"></select></label>
+<p>Post to: <label><input type="checkbox" value="youtube"> YouTube Shorts</label><label><input type="checkbox" value="facebook"> Facebook Reels</label><label><input type="checkbox" value="instagram"> Instagram Reels</label><label><input type="checkbox" value="tiktok"> TikTok (sent to your inbox to finish)</label></p>
+<p>Instagram and TikTok are sent by this app, so leave it running (it stays in the tray) with the PC awake.</p>
+<label>Title<input id="title" maxlength="100"></label>
+<label>Description<textarea id="description" rows="6"></textarea></label>
+<label>Tags (comma separated)<input id="tags"></label>
+<label>Date<input type="date" id="date"></label><label>Time (this PC’s clock)<input type="time" id="time"></label>
+<label>YouTube visibility<select id="visibility"><option value="schedule">Publish at the date and time above</option><option>private</option><option>unlisted</option><option>public</option></select></label>
+<label>Category<select id="category"><option value="1">Film &amp; Animation</option><option value="23">Comedy</option><option value="24">Entertainment</option></select></label>
+<label><input type="checkbox" id="madeForKids"> Made for kids</label><label><input type="checkbox" id="synthetic"> Contains realistic altered or synthetic content</label>
+<button id="save">Save</button> <button id="send">Save and schedule</button>
+<ul id="list"></ul></section>
+<section><h2>Accounts</h2><p id="state"></p>
+<label>Platform<select id="name"><option value="youtube">YouTube</option><option value="meta">Facebook and Instagram</option><option value="tiktok">TikTok</option></select></label>
+<label>Client ID / App ID / Client key<input id="cid"></label><label>Secret<input id="secret" type="password"></label>
+<label>Meta user access token (Facebook and Instagram only)<input id="token" type="password"></label><button id="connect">Connect</button></section>
+<script>
+const $ = id => document.getElementById(id), F = ['ep', 'title', 'description', 'tags', 'date', 'time', 'visibility', 'category'], C = ['madeForKids', 'synthetic'];
+let data;
+const say = t => $('msg').textContent = t;
+const api = async (p, b) => { const r = await fetch('/api/' + p, b === undefined ? {} : { method: 'POST', body: b }), o = await r.json(); if (!r.ok) throw new Error(o.error); return o; };
+const run = f => async e => { try { await f(e); } catch (x) { say(x.message); } };
+function show() { const p = data.posts.find(x => x.ep === $('ep').value) || {}; for (const k of F.slice(1)) $(k).value = p[k] ?? ({ time: '18:00', visibility: 'schedule', category: '1' }[k] || ''); for (const k of C) $(k).checked = !!p[k]; for (const b of boxes()) b.checked = (p.platforms || ['youtube']).includes(b.value); }
+async function load(ep = $('ep').value) {
+  data = await api('posts');
+  $('ep').replaceChildren(...data.episodes.map(e => new Option(e.ep + (e.ready ? '' : ' (not exported)'), e.ep))); if (ep) $('ep').value = ep; show();
+  $('list').replaceChildren(...data.posts.map(p => { const li = document.createElement('li'); li.textContent = `${p.date || 'no date'} · ${p.title} · ` + (Object.entries(p.results || {}).map(([n, r]) => `${n}: ${r.status}`).join(' · ') || p.status); li.onclick = () => { $('ep').value = p.ep; show(); }; return li; }));
+  $('state').textContent = 'Connected: ' + (data.connected.join(', ') || 'none');
+}
+const boxes = () => [...document.querySelectorAll('input[value]')].filter(b => b.type === 'checkbox');
+const save = () => api('post', JSON.stringify({ ...Object.fromEntries([...F.map(k => [k, $(k).value]), ...C.map(k => [k, $(k).checked])]), platforms: boxes().filter(b => b.checked).map(b => b.value) }));
+$('ep').onchange = show;
+$('save').onclick = run(async () => { await save(); await load(); say('Saved.'); });
+$('send').onclick = run(async () => { if (!confirm('Schedule “' + $('title').value + '” on the ticked platforms?')) return; await save(); say('Sending…'); await api('approve?id=' + $('ep').value, ''); await load(); say('Done. Check each platform’s status in the list.'); });
+$('connect').onclick = run(async () => { const o = await api('connect', JSON.stringify({ name: $('name').value, id: $('cid').value.trim(), secret: $('secret').value.trim(), token: $('token').value.trim() })); if (o.url) { window.open(o.url); say('Finish signing in in your browser, then come back.'); } else { say(o.message); await load(); } });
+const add = async files => { for (const f of files) { const r = await api('import?name=' + encodeURIComponent(f.name), f); say('Added ' + r.map(x => x.ep + (x.replaced ? ' (old copy moved to backups)' : '')).join(', ') + '. Open the Studio to build sound and export.'); await load(r[0].ep); } };
+$('drop').ondragover = e => e.preventDefault();
+$('drop').ondrop = run(async e => { e.preventDefault(); await add(e.dataTransfer.files); });
+$('pick').onchange = run(e => add(e.target.files));
+onfocus = run(async () => { data = await api('posts'); $('state').textContent = 'Connected: ' + (data.connected.join(', ') || 'none'); });
+run(load)();
+</script>

@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>render</title><body style="margin:0;background:#000"><canvas id="c"></canvas>
+<script type="module">
+import { createPlayer } from './player.js';
+const q = new URLSearchParams(location.search), ep = q.get('ep'), base = `/episodes/${ep}/`;
+try {
+  const [raw, voice, { times, arts }] = await Promise.all([base + 'scene.json', base + 'build/voice.json', '/times'].map(f => fetch(f).then(r => r.json())));
+  if (arts) raw.art = Object.fromEntries(arts.map(k => [k, raw.art[k]])); // load only what is needed
+  const c = document.getElementById('c'), pl = await createPlayer(c, raw, voice, base, +q.get('scale') || 1), sends = [];
+  for (let i = 0; i < times.length; i++) {
+    pl.render(times[i]); const b = await new Promise(r => c.toBlob(r, 'image/jpeg', .95));
+    sends.push(fetch('/frame?i=' + i, { method: 'POST', body: b })); if (sends.length > 3) await sends.shift();
+  }
+  await Promise.all(sends); await fetch('/done', { method: 'POST' });
+} catch (e) { await fetch('/done', { method: 'POST', body: String(e.stack || e) }); }
+</script>

@@ -1,0 +1,254 @@
+{
+ "rain": {
+  "file": "rain.f32",
+  "seconds": 28,
+  "title": "Rain and thunder (1).ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rain_and_thunder_(1).ogg"
+ },
+ "thunder": {
+  "file": "thunder.f32",
+  "seconds": 8,
+  "title": "Tonitrus.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tonitrus.ogg"
+ },
+ "thunder2": {
+  "file": "thunder2.f32",
+  "seconds": 8.02,
+  "title": "Tonitrus.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tonitrus.ogg"
+ },
+ "knock": {
+  "file": "knock.f32",
+  "seconds": 1.25,
+  "title": "Knocking on wood or door.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg"
+ },
+ "knock2": {
+  "file": "knock2.f32",
+  "seconds": 1,
+  "title": "Knocking on wood or door.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg"
+ },
+ "steps": {
+  "file": "steps.f32",
+  "seconds": 7.2,
+  "title": "Pausoak harrizko korridore batean.wav",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Pausoak_harrizko_korridore_batean.wav"
+ },
+ "step1": {
+  "file": "step1.f32",
+  "seconds": 0.42,
+  "title": "Pausoak harrizko korridore batean.wav",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Pausoak_harrizko_korridore_batean.wav"
+ },
+ "liftup": {
+  "file": "liftup.f32",
+  "seconds": 20,
+  "title": "Hydraulic lift pushing up.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hydraulic_lift_pushing_up.ogg"
+ },
+ "liftdown": {
+  "file": "liftdown.f32",
+  "seconds": 15,
+  "title": "Hydraulic lift down.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hydraulic_lift_down.ogg"
+ },
+ "liftstop": {
+  "file": "liftstop.f32",
+  "seconds": 2.2,
+  "title": "Hydraulic lift down.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hydraulic_lift_down.ogg"
+ },
+ "schoolbell": {
+  "file": "schoolbell.f32",
+  "seconds": 4.6,
+  "title": "Old school bell 4.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_school_bell_4.ogg"
+ },
+ "bell": {
+  "file": "bell.f32",
+  "seconds": 5,
+  "title": "Striking a bell 15cm large.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Striking_a_bell_15cm_large.ogg"
+ },
+ "bell2": {
+  "file": "bell2.f32",
+  "seconds": 5,
+  "title": "Striking a bell 15cm large.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Striking_a_bell_15cm_large.ogg"
+ },
+ "rattle": {
+  "file": "rattle.f32",
+  "seconds": 1.2,
+  "title": "Hitting a wire cage.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hitting_a_wire_cage.ogg"
+ },
+ "clatter": {
+  "file": "clatter.f32",
+  "seconds": 1.6,
+  "title": "Ringing light metal piece on hard floor.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ringing_light_metal_piece_on_hard_floor.ogg"
+ },
+ "wood": {
+  "file": "wood.f32",
+  "seconds": 1,
+  "title": "Hitting wooden pole.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hitting_wooden_pole.ogg"
+ },
+ "wrapper": {
+  "file": "wrapper.f32",
+  "seconds": 3.1,
+  "title": "Food wrapper crumpling.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Food_wrapper_crumpling.ogg"
+ },
+ "bag": {
+  "file": "bag.f32",
+  "seconds": 2.1,
+  "title": "Plastic bag.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Plastic_bag.ogg"
+ },
+ "tear": {
+  "file": "tear.f32",
+  "seconds": 1.46,
+  "title": "Tearing off small strip.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tearing_off_small_strip.ogg"
+ },
+ "tack": {
+  "file": "tack.f32",
+  "seconds": 0.29,
+  "title": "Mechanical tack.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Mechanical_tack.ogg"
+ },
+ "knob": {
+  "file": "knob.f32",
+  "seconds": 0.7,
+  "title": "Metal rotary knob.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Metal_rotary_knob.ogg"
+ },
+ "knobturn": {
+  "file": "knobturn.f32",
+  "seconds": 2.2,
+  "title": "Metal rotary knob.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Metal_rotary_knob.ogg"
+ },
+ "spring": {
+  "file": "spring.f32",
+  "seconds": 1.72,
+  "title": "Comic spring up or magic trick.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Comic_spring_up_or_magic_trick.ogg"
+ },
+ "vanish": {
+  "file": "vanish.f32",
+  "seconds": 1.5,
+  "title": "Comic vanishing magic trick.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Comic_vanishing_magic_trick.ogg"
+ },
+ "sting": {
+  "file": "sting.f32",
+  "seconds": 2.4,
+  "title": "Ba dum bum stings.ogg",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ba_dum_bum_stings.ogg"
+ },
+ "sting2": {
+  "file": "sting2.f32",
+  "seconds": 2.9,
+  "title": "Ba dum bum stings.ogg",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ba_dum_bum_stings.ogg"
+ },
+ "musicbox": {
+  "file": "musicbox.f32",
+  "seconds": 2.1,
+  "title": "Music Box Sound Effect.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Music_Box_Sound_Effect.ogg"
+ },
+ "motor": {
+  "file": "motor.f32",
+  "seconds": 3.5,
+  "title": "Compressor motor.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Compressor_motor.ogg"
+ },
+ "steam": {
+  "file": "steam.f32",
+  "seconds": 19.99,
+  "title": "Steam engine.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Steam_engine.ogg"
+ },
+ "smack": {
+  "file": "smack.f32",
+  "seconds": 0.46,
+  "title": "Lip smack.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lip_smack.ogg"
+ },
+ "robot": {
+  "file": "robot.f32",
+  "seconds": 0.55,
+  "title": "Little robot buzzing.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Little_robot_buzzing.ogg"
+ },
+ "robot2": {
+  "file": "robot2.f32",
+  "seconds": 2.1,
+  "title": "Little robot buzzing.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Little_robot_buzzing.ogg"
+ },
+ "truck": {
+  "file": "truck.f32",
+  "seconds": 23.99,
+  "title": "Lift truck 1.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lift_truck_1.ogg"
+ },
+ "appear": {
+  "file": "appear.f32",
+  "seconds": 1.07,
+  "title": "Magical appearance.ogg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Magical_appearance.ogg"
+ },
+ "piano": {
+  "file": "piano.f32",
+  "seconds": 1.5,
+  "title": "Deslizando o dedo no piano.ogg",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Deslizando_o_dedo_no_piano.ogg"
+ },
+ "card": {
+  "file": "card.f32",
+  "seconds": 0.59,
+  "title": "Virada de Carta.ogg",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Virada_de_Carta.ogg"
+ }
+}

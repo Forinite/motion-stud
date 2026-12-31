@@ -1,0 +1,10 @@
+node_modules/
+dist/
+cache/
+backups/
+**/build/
+*.mp4
+channel/youtube-keys.json
+episodes/
+channel/
+CASE-STUDY.md

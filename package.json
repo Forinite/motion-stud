@@ -1,0 +1,8 @@
+{ "name": "motion-studio", "productName": "Motion Studio", "version": "1.0.0", "type": "module", "description": "Motion comic studio", "author": "ToonTuned Me", "main": "app/main.mjs",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win --publish never" },
+  "dependencies": { "ffmpeg-static": "^5.2.0", "ffprobe-static": "^3.1.0" },
+  "devDependencies": { "electron": "45.8.3", "electron-builder": "26.18.0" },
+  "build": { "appId": "me.toontuned.motionstudio", "asar": false, "directories": { "output": "dist" },
+    "files": ["app/**", "engine/**", "web/**", "episodes/**", "sounds/**", "channel/**", "README.md", "package.json", { "from": "vendor", "to": "vendor" }],
+    "win": { "target": ["nsis", "portable"] }, "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true },
+    "portable": { "artifactName": "Motion-Studio-portable.exe" } } }

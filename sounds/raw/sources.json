@@ -1,0 +1,205 @@
+{
+ "rain": {
+  "file": "rain.ogg",
+  "title": "Rain and thunder (1).ogg",
+  "licence": "Public domain",
+  "by": "ezwa",
+  "source": "https://commons.wikimedia.org/wiki/File:Rain_and_thunder_(1).ogg"
+ },
+ "knock": {
+  "file": "knock.ogg",
+  "title": "Knocking on wood or door.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg"
+ },
+ "steps": {
+  "file": "steps.wav",
+  "title": "Pausoak harrizko korridore batean.wav",
+  "licence": "Public domain",
+  "by": "Claude",
+  "source": "https://commons.wikimedia.org/wiki/File:Pausoak_harrizko_korridore_batean.wav"
+ },
+ "liftup": {
+  "file": "liftup.ogg",
+  "title": "Hydraulic lift pushing up.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Hydraulic_lift_pushing_up.ogg"
+ },
+ "thunder": {
+  "file": "thunder.ogg",
+  "title": "Tonitrus.ogg",
+  "licence": "Public domain",
+  "by": "Mysid",
+  "source": "https://commons.wikimedia.org/wiki/File:Tonitrus.ogg"
+ },
+ "liftdown": {
+  "file": "liftdown.ogg",
+  "title": "Hydraulic lift down.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Hydraulic_lift_down.ogg"
+ },
+ "schoolbell": {
+  "file": "schoolbell.ogg",
+  "title": "Old school bell 4.ogg",
+  "licence": "Public domain",
+  "by": "ezwa",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_school_bell_4.ogg"
+ },
+ "bell": {
+  "file": "bell.ogg",
+  "title": "Striking a bell 15cm large.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Striking_a_bell_15cm_large.ogg"
+ },
+ "cage": {
+  "file": "cage.ogg",
+  "title": "Hitting a wire cage.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Hitting_a_wire_cage.ogg"
+ },
+ "metal": {
+  "file": "metal.ogg",
+  "title": "Ringing light metal piece on hard floor.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Ringing_light_metal_piece_on_hard_floor.ogg"
+ },
+ "pole": {
+  "file": "pole.ogg",
+  "title": "Hitting wooden pole.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Hitting_wooden_pole.ogg"
+ },
+ "wrapper": {
+  "file": "wrapper.ogg",
+  "title": "Food wrapper crumpling.ogg",
+  "licence": "Public domain",
+  "by": "stilgar",
+  "source": "https://commons.wikimedia.org/wiki/File:Food_wrapper_crumpling.ogg"
+ },
+ "tear": {
+  "file": "tear.ogg",
+  "title": "Tearing off small strip.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Tearing_off_small_strip.ogg"
+ },
+ "bag": {
+  "file": "bag.ogg",
+  "title": "Plastic bag.ogg",
+  "licence": "Public domain",
+  "by": "soerena",
+  "source": "https://commons.wikimedia.org/wiki/File:Plastic_bag.ogg"
+ },
+ "tack": {
+  "file": "tack.ogg",
+  "title": "Mechanical tack.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Mechanical_tack.ogg"
+ },
+ "knob": {
+  "file": "knob.ogg",
+  "title": "Metal rotary knob.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Metal_rotary_knob.ogg"
+ },
+ "spring": {
+  "file": "spring.ogg",
+  "title": "Comic spring up or magic trick.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Comic_spring_up_or_magic_trick.ogg"
+ },
+ "vanish": {
+  "file": "vanish.ogg",
+  "title": "Comic vanishing magic trick.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Comic_vanishing_magic_trick.ogg"
+ },
+ "sting": {
+  "file": "sting.ogg",
+  "title": "Ba dum bum stings.ogg",
+  "licence": "CC0",
+  "by": "eggsandwichent",
+  "source": "https://commons.wikimedia.org/wiki/File:Ba_dum_bum_stings.ogg"
+ },
+ "musicbox": {
+  "file": "musicbox.ogg",
+  "title": "Music Box Sound Effect.ogg",
+  "licence": "Public domain",
+  "by": "Big Daddy",
+  "source": "https://commons.wikimedia.org/wiki/File:Music_Box_Sound_Effect.ogg"
+ },
+ "motor": {
+  "file": "motor.ogg",
+  "title": "Compressor motor.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Compressor_motor.ogg"
+ },
+ "steam": {
+  "file": "steam.ogg",
+  "title": "Steam engine.ogg",
+  "licence": "Public domain",
+  "by": "aradlaw",
+  "source": "https://commons.wikimedia.org/wiki/File:Steam_engine.ogg"
+ },
+ "smack": {
+  "file": "smack.ogg",
+  "title": "Lip smack.ogg",
+  "licence": "Public domain",
+  "by": "mastermesh",
+  "source": "https://commons.wikimedia.org/wiki/File:Lip_smack.ogg"
+ },
+ "phone": {
+  "file": "phone.ogg",
+  "title": "Telephone.ogg",
+  "licence": "Public domain",
+  "by": "Dsw4.",
+  "source": "https://commons.wikimedia.org/wiki/File:Telephone.ogg"
+ },
+ "robot": {
+  "file": "robot.ogg",
+  "title": "Little robot buzzing.ogg",
+  "licence": "Public domain",
+  "by": "stephan",
+  "source": "https://commons.wikimedia.org/wiki/File:Little_robot_buzzing.ogg"
+ },
+ "truck": {
+  "file": "truck.ogg",
+  "title": "Lift truck 1.ogg",
+  "licence": "Public domain",
+  "by": "ezwa",
+  "source": "https://commons.wikimedia.org/wiki/File:Lift_truck_1.ogg"
+ },
+ "appear": {
+  "file": "appear.ogg",
+  "title": "Magical appearance.ogg",
+  "licence": "Public domain",
+  "by": "gregoryweir",
+  "source": "https://commons.wikimedia.org/wiki/File:Magical_appearance.ogg"
+ },
+ "piano": {
+  "file": "piano.ogg",
+  "title": "Deslizando o dedo no piano.ogg",
+  "licence": "CC0",
+  "by": "Rafael Tavares Juliani",
+  "source": "https://commons.wikimedia.org/wiki/File:Deslizando_o_dedo_no_piano.ogg"
+ },
+ "card": {
+  "file": "card.ogg",
+  "title": "Virada de Carta.ogg",
+  "licence": "CC0",
+  "by": "Rafael Tavares Juliani",
+  "source": "https://commons.wikimedia.org/wiki/File:Virada_de_Carta.ogg"
+ }
+}
